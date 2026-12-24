@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "defaults": {
+    "theme": "light",
+    "accent": "blue",
+    "wall": "dunes",
+    "icons": true,
+    "clock24": true,
+    "seconds": false,
+    "showDate": true,
+    "volume": 60,
+    "muted": false,
+    "saver": false,
+    "still": false,
+    "pins": ["files", "terminal", "notes", "settings"],
+    "tabbar": "dunes",
+    "deskPins": ["{home}/Projects", "{home}/Documents"]
+  },
+  "builtinApps": [
+    {"id": "files", "name": "Files", "icon": "files", "tile": "blue", "single": false, "w": 760, "h": 480, "minW": 420, "minH": 280},
+    {"id": "notes", "name": "Notes", "icon": "notes", "tile": "amber", "single": true, "w": 720, "h": 480, "minW": 400, "minH": 260},
+    {"id": "photos", "name": "Photos", "icon": "photos", "tile": "blue", "single": true, "w": 720, "h": 520, "minW": 400, "minH": 280},
+    {"id": "pdf", "name": "PDF Viewer", "icon": "pdf", "tile": "blue", "single": true, "w": 720, "h": 520, "minW": 400, "minH": 280},
+    {"id": "terminal", "name": "Terminal", "icon": "terminal", "tile": "dark", "single": false, "w": 640, "h": 400, "minW": 320, "minH": 200},
+    {"id": "settings", "name": "Settings", "icon": "settings", "tile": "slate", "single": true, "w": 720, "h": 480, "minW": 400, "minH": 280}
+  ],
+  "externalApps": [
+    {"id": "chromium", "name": "Chromium", "icon": "browser", "tile": "blue", "command": "chromium", "args": [], "class": "Chromium", "category": "Internet"},
+    {"id": "chatgpt", "name": "ChatGPT", "icon": "chat", "tile": "dark", "command": "chromium", "args": ["--app=https://chatgpt.com/"], "class": "SlateChatGPT", "category": "Internet"},
+    {"id": "claude", "name": "Claude", "icon": "spark", "tile": "amber", "command": "chromium", "args": ["--app=https://claude.ai/"], "class": "SlateClaude", "category": "Internet"},
+    {"id": "abiword", "name": "AbiWord", "icon": "doc", "tile": "slate", "command": "abiword", "args": [], "class": "AbiWord", "category": "Office"},
+    {"id": "gnumeric", "name": "Gnumeric", "icon": "table", "tile": "slate", "command": "gnumeric", "args": [], "class": "Gnumeric", "category": "Office"},
+    {"id": "aisleriot", "name": "Aisleriot", "icon": "games", "tile": "slate", "command": "aisleriot", "args": [], "class": "Aisleriot", "category": "Games"},
+    {"id": "gnome-mines", "name": "Mines", "icon": "bomb", "tile": "slate", "command": "gnome-mines", "args": [], "class": "Gnome-mines", "category": "Games"},
+    {"id": "gnome-sudoku", "name": "Sudoku", "icon": "table", "tile": "slate", "command": "gnome-sudoku", "args": [], "class": "Gnome-sudoku", "category": "Games"},
+    {"id": "synaptic", "name": "App Installer", "icon": "package", "tile": "slate", "command": "synaptic-pkexec", "args": [], "class": "Synaptic", "category": "System"},
+    {"id": "xfce4-terminal", "name": "Xfce Terminal", "icon": "terminal", "tile": "dark", "command": "xfce4-terminal", "args": [], "class": "Xfce4-terminal", "category": "System"}
+  ],
+  "fileAssociations": {
+    "doc": "abiword", "docx": "abiword", "odt": "abiword", "rtf": "abiword",
+    "xls": "gnumeric", "xlsx": "gnumeric", "ods": "gnumeric"
+  }
+}
