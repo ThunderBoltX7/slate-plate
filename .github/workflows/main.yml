@@ -1,0 +1,13 @@
+name: Build Slate
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: docker run --privileged -v "$PWD:/work" debian:trixie bash /work/build.sh
+      - run: gh release create "build-${{ github.run_number }}" *.iso --title "Slate build ${{ github.run_number }}" --notes "Test build"
+        env:
+          GH_TOKEN: ${{ github.token }}
